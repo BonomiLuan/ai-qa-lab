@@ -1,0 +1,37 @@
+# ViaCEP API — QA Report
+
+**Generated:** {{ generated_at }}
+**Agent:** Luan Bonomi / ai-qa-lab
+**API:** https://viacep.com.br
+
+## Summary
+
+| Total | Passed | Failed | Pass Rate |
+|-------|--------|--------|-----------|
+| {{ summary.total }} | {{ summary.passed }} | {{ summary.failed }} | {{ summary.pass_rate }}% |
+
+## Results
+
+| ID | Scenario | Expected Status | Actual Status | Result |
+|----|----------|-----------------|---------------|--------|
+{% for r in results -%}
+| {{ r.id }} | {{ r.name }} | {{ r.expected_status }} | {{ r.actual_status }} | {{ "✅ PASS" if r.passed else "❌ FAIL" }} |
+{% endfor %}
+
+## Findings
+
+{% if findings -%}
+{% for finding in findings -%}
+- {{ finding }}
+{% endfor %}
+{%- else -%}
+- No unexpected behaviors detected during this run.
+{%- endif %}
+
+## Methodology Note
+
+This report was generated using an AI-augmented QA methodology.
+Test scenarios were designed to cover the full input surface of the API:
+valid inputs, boundary cases, invalid formats, and non-existent resources.
+The same methodology is applied in production QA for financial services
+and healthcare systems where coverage gaps carry operational risk.

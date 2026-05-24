@@ -51,7 +51,7 @@ demos/
 
 ## Roadmap
 
-- [ ] ViaCEP demo (in progress)
+- [x] ViaCEP demo
 - [ ] OpenFDA — U.S. drug and adverse event data (healthcare domain)
 - [ ] Open Banking BR — Brazilian Central Bank APIs (fintech domain)
 - [ ] Comparative report: same agent, different domains

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+demos/viacep/reports/viacep_report_*.md
+demos/viacep/reports/exploration_summary.json
