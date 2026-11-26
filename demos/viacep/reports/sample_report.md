@@ -32,8 +32,6 @@
 
 ## Methodology Note
 
-This report was generated using an AI-augmented QA methodology.
 Test scenarios were designed to cover the full input surface of the API:
 valid inputs, boundary cases, invalid formats, and non-existent resources.
-The same methodology is applied in production QA for financial services
-and healthcare systems where coverage gaps carry operational risk.
+Method: explore → define contract → execute → report (see ai-qa-lab README).

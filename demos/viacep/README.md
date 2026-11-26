@@ -2,7 +2,7 @@
 
 ViaCEP is a free Brazilian public REST API that returns address data for a given postal code (CEP). It requires no authentication and is widely used in Brazilian web applications.
 
-This demo applies the AI-augmented QA methodology from `qa-ai-agent-toolkit` to ViaCEP, producing a reproducible, documented test run that any QA engineer can adapt.
+This demo applies the lab's four-step QA method (explore → define → execute → report) to ViaCEP, producing a reproducible, documented test run that any QA engineer can adapt.
 
 ## How to Run
 
@@ -37,4 +37,4 @@ This demo follows a four-step approach:
 
 ## Adapting This Demo
 
-The four-step pattern is not ViaCEP-specific. To apply it to any REST API, replace `VIACEP_BASE` in `runner.py` with your target base URL, define your own scenarios in `test_scenarios.py` (same dict schema), and the runner and reporter work unchanged. The `shared/http_client.py` wrapper handles timeouts and connection errors so your scenarios stay focused on business logic. A typical adaptation takes under an hour for a well-documented API and produces audit-ready evidence from day one.
+The four-step pattern is not ViaCEP-specific. To apply it to any REST API, replace `VIACEP_BASE` in `runner.py` with your target base URL, define your own scenarios in `test_scenarios.py` (same dict schema), and the runner and reporter work unchanged. The `shared/http_client.py` wrapper handles timeouts and connection errors so your scenarios stay focused on business logic. A typical adaptation takes under an hour for a well-documented API and gives you shareable test evidence from day one.
